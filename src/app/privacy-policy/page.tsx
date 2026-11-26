@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "Read the privacy policy of Fandrys India Private Limited. Learn how we handle and protect your commercial data and enquiry information.",
   alternates: {
-    canonical: "https://fandrys.com/privacy-policy",
+    canonical: "https://www.fandrys.com/privacy-policy",
   },
 };
 

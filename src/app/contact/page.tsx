@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Contact & Farm Location",
   description: "Get in touch with Fandrys India Private Limited in Parali, Beed, Maharashtra. Find our farm location on Google Maps, call us, or leave a review.",
   alternates: {
-    canonical: "https://fandrys.com/contact",
+    canonical: "https://www.fandrys.com/contact",
   },
 };
 

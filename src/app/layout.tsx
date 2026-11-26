@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import StockAnnouncementModal from "@/components/StockAnnouncementModal";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://fandrys.com"),
+  metadataBase: new URL("https://www.fandrys.com"),
   title: {
     default: "Fandrys | Large White Yorkshire Pig Farm Beed",
     template: "%s | Fandrys",

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Commercial Supply Enquiry",
   description: "Submit a commercial enquiry to Fandrys India Private Limited for Large White Yorkshire piglets, breeding stock, or bulk processed pork.",
   alternates: {
-    canonical: "https://fandrys.com/enquiry",
+    canonical: "https://www.fandrys.com/enquiry",
   },
 };
 

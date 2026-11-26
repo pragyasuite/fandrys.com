@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Terms of Service",
   description: "Read the terms of service for Fandrys India Private Limited. Outlines commercial trade terms, wholesale orders, and export container shipping.",
   alternates: {
-    canonical: "https://fandrys.com/terms-of-service",
+    canonical: "https://www.fandrys.com/terms-of-service",
   },
 };
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fandrys.com/sitemap.xml
+Sitemap: https://www.fandrys.com/sitemap.xml
